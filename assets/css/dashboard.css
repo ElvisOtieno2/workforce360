@@ -1,0 +1,1 @@
+.quick-actions{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.quick-action{min-height:82px;padding:12px;border:1px solid var(--border);border-radius:10px;background:#fff;text-align:left;cursor:pointer}.quick-action b{display:block;margin:8px 0 3px;font-size:12px}.quick-action span{color:var(--muted);font-size:10px}

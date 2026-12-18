@@ -1,0 +1,13 @@
+{
+  "organization": "Workforce360 Kenya",
+  "currency": "KES",
+  "message": "Demo records are generated automatically by assets/js/core/storage.js and persisted in browser LocalStorage.",
+  "minimums": {
+    "employees": 50,
+    "departments": 10,
+    "vacancies": 10,
+    "applicants": 20,
+    "leaveRequests": 15,
+    "payrollPeriods": 3
+  }
+}
